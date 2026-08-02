@@ -1,0 +1,19 @@
+{
+  "name": "親師導航員",
+  "short_name": "親師導航",
+  "description": "協助導師整理親師溝通與追蹤。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f2ea",
+  "theme_color": "#315c4f",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
